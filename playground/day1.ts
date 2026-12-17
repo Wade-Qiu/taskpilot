@@ -10,7 +10,7 @@ console.log(ids);
 type TaskStatus = "todo" | "doing" | "done";
 type Priority = "low" | "medium" | "high";
 
-interface Assigne {
+interface Assignee {
     name: string;
     email?: string;
 }
@@ -21,7 +21,7 @@ interface Task {
     status: TaskStatus;
     createAt: string;
     priority?: Priority;
-    assigne?: Assigne;
+    assignee?: Assignee;
 }
 
 function groupByStatus(tasks: Task[]): Record<TaskStatus, Task[]> {
@@ -42,7 +42,7 @@ function findById<T extends {id: string}> (items: T[], id: string): T | undefine
 }
 
 function getAssigneeName(task: Task): string {
-    return task.assigne?.name?? "未分配";
+    return task.assignee?.name?? "未分配";
 }
 
 function fakeFetchTasks(): Promise<Task[]> {
