@@ -1,9 +1,8 @@
-import { resolve } from "path";
 
 console.log("hello ts");
 const title: string = "写周报";   // 显式标注
 const count = 3;                   // 自动推断为 number
-let done = false;                  // boolean
+const done = false;                  // boolean
 const ids = ["a", "b"];  // 数组,也可以写 Array<string>
 console.log(ids);
 
@@ -19,7 +18,7 @@ interface Task {
     id: string;
     title: string;
     status: TaskStatus;
-    createAt: string;
+    createdAt: string;
     priority?: Priority;
     assignee?: Assignee;
 }
@@ -53,19 +52,19 @@ function fakeFetchTasks(): Promise<Task[]> {
                     id: "1",
                     title: "learn type script",
                     status: "todo",
-                    createAt: "2026-12-17"
+                    createdAt: "2026-12-17"
                 },
                  {
                     id: "2",
                     title: "learn AI",
                     status: "doing",
-                    createAt: "2026-12-17"
+                    createdAt: "2026-12-17"
                 },
                  {
                     id: "3",
                     title: "learn day1",
                     status: "done",
-                    createAt: "2026-12-17"
+                    createdAt: "2026-12-17"
                 },
             ]);
         }, 500)
@@ -81,6 +80,9 @@ async function main(): Promise<void> {
         console.log("countStatus: ", countStatus)
         const movedTasks = moveTask(tasks, "1", "doing")
         console.log("movedTasks: ", movedTasks)
+        console.log("original tasks: ", tasks)
+        const task = findById(tasks, "1");
+        console.log("task: ", task);
 
     } catch (error) {
         console.error("fakeFetchTasks error: ", error)

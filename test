@@ -1,0 +1,24 @@
+Frontend: (High priority)
+      - TypeScript fundamentals (types, generics, async/await)
+      - React core: components, props, state, hooks, list rendering, forms
+      - Next.js (App Router): routing, Server/Client Components, Route Handlers
+      - Tailwind CSS + shadcn/ui
+      - Side project "TaskPilot" (AI task kanban board):
+          1: static board, add/delete/move tasks, localStorage
+          2: drag & drop, form validation, state management, API routes
+          3-4: charts, responsive layout
+
+AI: (High priority)
+      - LLM fundamentals: token, context window, prompt, structured output
+      - Vercel AI SDK: streaming chat, tool calling
+      - AI agent development: build an agent in TaskPilot
+          (createTask / moveTask / listTasks tools, multi-step loop, human approval)
+      - Agent Skills (SKILL.md):
+          Dev skills for CodeMie: java-to-react-mentor, taskpilot-conventions
+          Runtime skills for the agent: task-breakdown, weekly-report
+          Skill loading in the app
+      - MCP: build a minimal MCP server and connect it to the agent
+
+English: (High priority)
+      - Use AI tools to improve oral English and vocabulary
+      - Take the English assessment and upgrade to B1+
