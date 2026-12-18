@@ -1,3 +1,5 @@
+import type { Task } from "../lib/task";
+
 interface TaskCardProps {
     task: Task;
     onDelete?: (id: string) => void;
