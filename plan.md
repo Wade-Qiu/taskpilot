@@ -32,7 +32,7 @@
 - [x] Day 4:表单、事件、useEffect、localStorage
 - [x] Day 5:Next.js 路由和 Tailwind 布局
 - [x] Day 6:shadcn/ui 整合
-- [ ] Day 7:第一个 Skill + LLM 基础 + 复盘
+- [~] Day 7:第一个 Skill + LLM 基础 + 复盘（文档已准备，待实际试用和独立自测）
 - [ ] 第 2 周 ~ 第 4 周(见下文)
 
 ## 三、第 1 周:前端基础 + 第一个 Skill(20h)
@@ -92,7 +92,7 @@
 ### 开发期 Skill(给 Github Copilot 用)
 | Skill | 状态 | 说明 |
 |---|---|---|
-| `java-to-react-mentor` | 待完成 | Java 类比讲解前端 |
+| `java-to-react-mentor` | 初稿完成，待试用 | Java 类比讲解前端 |
 | `taskpilot-conventions` | 待开始 | 目录结构、命名、组件规范 |
 | `component-scaffold` | 待开始 | 组件、类型、测试模板 |
 
@@ -149,6 +149,6 @@
 
 ## 十一、当前进度(每次更新)
 
-- **当前阶段**:第 1 周 Day 6
-- **下一步**:进入 Day 7,编写第一个开发期 Skill 并学习 LLM 基础
-- **最近更新**:表单和删除操作使用 shadcn 风格控件,看板空列有可访问的空状态提示
+- **当前阶段**:第 1 周 Day 7（待验证）
+- **下一步**:在 Copilot Agent Mode 试用 `java-to-react-mentor`,完成无 AI 自测后复盘
+- **最近更新**:已创建首个 Copilot Skill 初稿及 LLM 基础、自测学习文档
