@@ -1,5 +1,6 @@
 import type { Task, TaskStatus } from "../lib/task";
 import TaskCard from "./task-card";
+import EmptyState from "./ui/empty-state";
 
 interface TaskColumnProps {
   title: string;
@@ -21,9 +22,10 @@ export default function TaskColumn({
       </h2>
 
       {tasks.length === 0 ? (
-        <p className="rounded-md border border-dashed border-gray-300 p-4 text-center text-sm text-gray-500">
-          暂无任务
-        </p>
+        <EmptyState
+          title="暂无任务"
+          description="添加任务或将其他任务移动到此列。"
+        />
       ) : (
         <div className="flex flex-col gap-3">
           {tasks.map((task) => (

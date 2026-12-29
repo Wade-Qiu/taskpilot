@@ -1,4 +1,5 @@
 import type { Task, TaskStatus } from "../lib/task";
+import { Button } from "./ui/button";
 
 interface TaskCardProps {
   task: Task;
@@ -42,13 +43,14 @@ export default function TaskCard({ task, onDelete, onMove }: TaskCardProps) {
         )}
 
         {onDelete && (
-          <button
+          <Button
             type="button"
+            variant="destructive"
+            size="sm"
             onClick={() => onDelete(task.id)}
-            className="rounded-md bg-red-500 px-3 py-1 text-sm text-white hover:bg-red-600"
           >
             删除
-          </button>
+          </Button>
         )}
       </div>
     </div>

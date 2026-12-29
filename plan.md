@@ -31,7 +31,7 @@
 - [x] Day 3:state 和列表交互
 - [x] Day 4:表单、事件、useEffect、localStorage
 - [x] Day 5:Next.js 路由和 Tailwind 布局
-- [ ] Day 6:shadcn/ui 整合
+- [x] Day 6:shadcn/ui 整合
 - [ ] Day 7:第一个 Skill + LLM 基础 + 复盘
 - [ ] 第 2 周 ~ 第 4 周(见下文)
 
@@ -149,6 +149,6 @@
 
 ## 十一、当前进度(每次更新)
 
-- **当前阶段**:第 1 周 Day 5
-- **下一步**:进入 Day 6,用 shadcn/ui 整合表单、按钮和空状态
-- **最近更新**:新增 `/about` 路由与共享导航,看板适配桌面三列和窄屏单列布局
+- **当前阶段**:第 1 周 Day 6
+- **下一步**:进入 Day 7,编写第一个开发期 Skill 并学习 LLM 基础
+- **最近更新**:表单和删除操作使用 shadcn 风格控件,看板空列有可访问的空状态提示
