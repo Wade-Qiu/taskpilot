@@ -1,4 +1,4 @@
-import TaskBoard from "../components/task-board";
+import KanbanBoard from "../components/kanban-board";
 import type { Task } from "../lib/task";
 
 const sampleTasks: Task[] = [
@@ -6,7 +6,7 @@ const sampleTasks: Task[] = [
     id: "1",
     title: "学习 TypeScript 类型",
     status: "todo",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
     priority: "high",
     assignee: {
       name: "Wade",
@@ -17,14 +17,14 @@ const sampleTasks: Task[] = [
     id: "2",
     title: "实现 TaskCard",
     status: "todo",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
     priority: "medium",
   },
   {
     id: "3",
     title: "实现 TaskColumn",
     status: "doing",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
     priority: "high",
     assignee: {
       name: "Qiu",
@@ -34,14 +34,14 @@ const sampleTasks: Task[] = [
     id: "4",
     title: "实现 TaskBoard",
     status: "doing",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
     priority: "low",
   },
   {
     id: "5",
     title: "完成分组练习",
     status: "done",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
     priority: "medium",
     assignee: {
       name: "Wade",
@@ -51,7 +51,7 @@ const sampleTasks: Task[] = [
     id: "6",
     title: "预习 React 状态管理",
     status: "done",
-    createdAt: "2026-12-17",
+    createdAt: "2026-12-25",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function Home() {
         任务看板
       </h1>
 
-      <TaskBoard tasks={sampleTasks} />
+      <KanbanBoard initialTasks={sampleTasks} />
     </main>
   );
 }
