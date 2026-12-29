@@ -1,12 +1,19 @@
-import type { Task } from "../lib/task";
+import type { Task, TaskStatus } from "../lib/task";
 import TaskCard from "./task-card";
 
 interface TaskColumnProps {
   title: string;
   tasks: Task[];
+  onDelete: (id: string) => void;
+  onMove: (id: string, newStatus: TaskStatus) => void;
 }
 
-export default function TaskColumn({ title, tasks }: TaskColumnProps) {
+export default function TaskColumn({
+  title,
+  tasks,
+  onDelete,
+  onMove,
+}: TaskColumnProps) {
   return (
     <section className="flex w-72 flex-col rounded-xl bg-gray-100 p-4">
       <h2 className="mb-3 text-lg font-bold text-gray-800">
@@ -20,7 +27,12 @@ export default function TaskColumn({ title, tasks }: TaskColumnProps) {
       ) : (
         <div className="flex flex-col gap-3">
           {tasks.map((task) => (
-            <TaskCard key={task.id} task={task} />
+            <TaskCard
+              key={task.id}
+              task={task}
+              onDelete={onDelete}
+              onMove={onMove}
+            />
           ))}
         </div>
       )}

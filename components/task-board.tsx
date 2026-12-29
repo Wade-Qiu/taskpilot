@@ -4,6 +4,8 @@ import TaskColumn from "./task-column";
 
 interface TaskBoardProps {
   tasks: Task[];
+  onDelete: (id: string) => void;
+  onMove: (id: string, newStatus: TaskStatus) => void;
 }
 
 const columnConfig: { status: TaskStatus; title: string }[] = [
@@ -12,7 +14,7 @@ const columnConfig: { status: TaskStatus; title: string }[] = [
   { status: "done", title: "已完成" },
 ];
 
-export default function TaskBoard({ tasks }: TaskBoardProps) {
+export default function TaskBoard({ tasks, onDelete, onMove }: TaskBoardProps) {
   const groupedTasks = groupByStatus(tasks);
 
   return (
@@ -22,6 +24,8 @@ export default function TaskBoard({ tasks }: TaskBoardProps) {
           key={column.status}
           title={column.title}
           tasks={groupedTasks[column.status]}
+          onDelete={onDelete}
+          onMove={onMove}
         />
       ))}
     </div>

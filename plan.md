@@ -21,15 +21,15 @@
 | 拖拽 / 图表 | dnd-kit / Recharts |
 | AI | Vercel AI SDK(以 ai-sdk.dev 最新文档为准) |
 | 存储 | localStorage → SQLite 或 Supabase |
-| 开发辅助 | CodeMie |
+| 开发辅助 | Github Copilot |
 
 ## 二、学习进度总览
 
 - [x] Day 0:环境准备(Next.js、shadcn、Git 初始化)
 - [~] Day 1:TypeScript 基础(练习已完成,**待收尾**:见下方"待办")
 - [~] Day 2:组件和 props(已开始,练习进行中)
-- [ ] Day 3:state 和列表交互
-- [ ] Day 4:表单、事件、useEffect、localStorage
+- [x] Day 3:state 和列表交互
+- [x] Day 4:表单、事件、useEffect、localStorage
 - [ ] Day 5:Next.js 路由和 Tailwind 布局
 - [ ] Day 6:shadcn/ui 整合
 - [ ] Day 7:第一个 Skill + LLM 基础 + 复盘
@@ -89,7 +89,7 @@
 
 ## 七、Skill 清单
 
-### 开发期 Skill(给 CodeMie 用)
+### 开发期 Skill(给 Github Copilot 用)
 | Skill | 状态 | 说明 |
 |---|---|---|
 | `java-to-react-mentor` | 待完成 | Java 类比讲解前端 |
@@ -125,7 +125,7 @@
 - [ ] 完成 `TaskCard`、`TaskColumn`、`TaskBoard`
 - [ ] `app/page.tsx` 渲染看板
 - [ ] 回答思考题:数据应放哪个组件?`title` 用 `string` 还是 `TaskStatus`?
-- [ ] 提交并推送,贴代码给 CodeMie 审查
+- [ ] 提交并推送,贴代码给 Github Copilot 审查
 
 ## 九、学习习惯
 
@@ -149,6 +149,6 @@
 
 ## 十一、当前进度(每次更新)
 
-- **当前阶段**:第 1 周 Day 2
-- **下一步**:完成 Day 1 收尾,然后完成 Day 2 组件练习
-- **最近更新**:Day 1 的 `tsc --noEmit` 已通过
+- **当前阶段**:第 1 周 Day 4
+- **下一步**:完成删除、移动和 localStorage 验证,进入 Day 5 的路由与布局练习
+- **最近更新**:已完成任务新增、删除、状态移动及刷新后持久化
