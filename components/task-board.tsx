@@ -18,7 +18,7 @@ export default function TaskBoard({ tasks, onDelete, onMove }: TaskBoardProps) {
   const groupedTasks = groupByStatus(tasks);
 
   return (
-    <div className="flex gap-4 overflow-x-auto p-4">
+    <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
       {columnConfig.map((column) => (
         <TaskColumn
           key={column.status}

@@ -30,7 +30,7 @@
 - [~] Day 2:组件和 props(已开始,练习进行中)
 - [x] Day 3:state 和列表交互
 - [x] Day 4:表单、事件、useEffect、localStorage
-- [ ] Day 5:Next.js 路由和 Tailwind 布局
+- [x] Day 5:Next.js 路由和 Tailwind 布局
 - [ ] Day 6:shadcn/ui 整合
 - [ ] Day 7:第一个 Skill + LLM 基础 + 复盘
 - [ ] 第 2 周 ~ 第 4 周(见下文)
@@ -149,6 +149,6 @@
 
 ## 十一、当前进度(每次更新)
 
-- **当前阶段**:第 1 周 Day 4
-- **下一步**:完成删除、移动和 localStorage 验证,进入 Day 5 的路由与布局练习
-- **最近更新**:已完成任务新增、删除、状态移动及刷新后持久化
+- **当前阶段**:第 1 周 Day 5
+- **下一步**:进入 Day 6,用 shadcn/ui 整合表单、按钮和空状态
+- **最近更新**:新增 `/about` 路由与共享导航,看板适配桌面三列和窄屏单列布局

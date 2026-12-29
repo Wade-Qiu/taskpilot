@@ -15,7 +15,7 @@ export default function TaskColumn({
   onMove,
 }: TaskColumnProps) {
   return (
-    <section className="flex w-72 flex-col rounded-xl bg-gray-100 p-4">
+    <section className="flex w-full min-w-0 flex-col rounded-xl bg-gray-100 p-4">
       <h2 className="mb-3 text-lg font-bold text-gray-800">
         {title} ({tasks.length})
       </h2>

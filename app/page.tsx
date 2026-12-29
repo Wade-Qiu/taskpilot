@@ -57,12 +57,14 @@ const sampleTasks: Task[] = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gray-50 p-6">
-      <h1 className="mb-6 text-2xl font-bold text-gray-900">
-        任务看板
-      </h1>
-
+    <div>
+      <div className="mb-6">
+        <h1 className="text-2xl font-bold text-gray-900">任务看板</h1>
+        <p className="mt-1 text-sm text-gray-600">
+          管理任务状态；新增和更新会保存在当前浏览器中。
+        </p>
+      </div>
       <KanbanBoard initialTasks={sampleTasks} />
-    </main>
+    </div>
   );
 }
